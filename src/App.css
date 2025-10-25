@@ -1,0 +1,434 @@
+/* --- Base Styles --- */
+body {
+  margin: 0;
+  font-family: 'Open Sans', sans-serif;
+  color: #4b2e05;
+  background: linear-gradient(135deg, #ffe6f0, #fff0f5);
+}
+
+.logo {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  color: #e60073;
+  font-size: 45px;
+  font-weight: bolder;
+  padding-left: 50px;
+}
+
+.navbar {
+  background-color: #ffd5e1;
+  padding: 0 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+/* Desktop links */
+.nav-links.desktop {
+  display: flex;
+  gap: 15px;
+}
+.nav-links.desktop a {
+  color: #7a004b;
+  margin: 0 15px;
+  font-weight: 800;
+  font-size: larger;
+  text-decoration: none;
+}
+.nav-links.desktop a:hover {
+  color: #e60073;
+}
+
+/* Mobile links hidden by default */
+.nav-links.mobile {
+  display: none;
+}
+
+/* --- Hero Section --- */
+.hero {
+  position: relative;
+  height: 50vh;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  text-align: left;
+  color: #4b2e05;
+  margin-top: 50px;
+  margin-left: 5px;
+  margin-right: 80px;
+}
+.Bakery-Girl {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  margin-top: 20px;
+  padding-left: 170px;
+}
+.Bakery-Girl img {
+  max-width: 300px;
+  width: 100%;
+  max-height: 300px;
+  height: auto;
+  border-radius: 50%;
+}
+.Bakery-Girl p {
+  text-align: center;
+  font-size: large;
+  font-weight: bold;
+  color: #4b2e05;
+  margin: 0;
+}
+.hero-content {
+  font-size: medium;
+  font-weight: bold;
+  background-color: #fff7f8;
+  color: #4b2e05;
+  text-align: center;
+  flex-direction: row;
+  justify-content: space-between;
+  padding-left: 80px;
+  padding: 50px;
+  padding-right: 60px;
+  border-radius: 20px;
+  border: 3px solid #ffd5e1;
+  box-shadow: 0 5px 15px rgb(230, 0, 115, 0.2);
+  max-width: 400px;
+  margin-top: 50px;
+  margin-bottom: 40px;
+  margin-right: 100px;
+}
+.hero-content:hover {
+  box-shadow: 0 8px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Buttons */
+.btn {
+  background-color: #e60073;
+  color: white;
+  padding: 12px 28px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bolder;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+}
+.btn:hover {
+  background-color: #ff5c9d;
+}
+
+/* Bestsellers Section */
+.bestsellers {
+  text-align: center;
+  padding: 80px 20px;
+}
+.bestsellers h3 {
+  color: #7a004b;
+  font-size: 50px;
+  margin-bottom: 20px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.bestsellers p {
+  font-size: medium;
+  font-style: italic;
+  margin-bottom: 40px;
+}
+
+/* Cards container */
+.card-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  font-weight: bolder;
+  gap: 25px;
+  padding: 0 20px;
+}
+.card {
+  background-color: white;
+  border-radius: 20px;
+  width: 250px;
+  border: 2px solid #ffd5e1;
+  box-shadow: 0 5px 15px rgba(230, 0, 115, 0.2);
+  text-align: center;
+  padding: 20px;
+}
+.card:hover {
+  box-shadow: 0 8px 12px rgba(0, 0, 0, 0.15);
+}
+.card img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin-bottom: 15px;
+}
+.card h4 {
+  color: #e60073;
+  margin: 10px 0 5px;
+  font-size: 18px;
+}
+.card p {
+  font-size: 14px;
+  color: #4b2e05;
+}
+
+/* About Section */
+.about h3 {
+  color: #7a004b;
+  font-size: 50px;
+  margin-bottom: 20px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.about p {
+  font-size: large;
+  font-style: italic;
+  font-weight: bold;
+}
+.about {
+  text-align: center;
+  padding: 60px;
+  line-height: 1.8;
+}
+.about img {
+  margin-top: 20px;
+  width: 250px;
+  height: 150px;
+  padding: 20px;
+  border-radius: 20px;
+}
+
+/* Menu Section */
+.menu h3 {
+  color: #7a004b;
+  font-size: 50px;
+  margin-bottom: 20px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.menu {
+  text-align: center;
+  padding: 60px 20px;
+}
+.menu-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+}
+.menu-card {
+  background-color: white;
+  border-radius: 25px;
+  width: 250px;
+  border: 2px solid #ffd5e1;
+  font-size: large;
+  font-weight: bolder;
+  box-shadow: 0 5px 15px rgba(230, 0, 115, 0.2);
+  text-align: center;
+  padding: 20px;
+}
+.menu-card:hover {
+  box-shadow: 0 8px 12px rgba(0, 0, 0, 0.15);
+}
+.menu-card img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin-bottom: 10px;
+}
+.menu-card h4 {
+  color: #e60073;
+  margin-top: 10px;
+}
+
+/* Contact Section */
+.Contact h3 {
+  color: #7a004b;
+  font-size: 50px;
+  margin-bottom: 20px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.Contact {
+  text-align: center;
+  padding: 60px 20px;
+  font-size: large;
+  font-weight: bolder;
+}
+.Contact p {
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+/* Footer */
+.footer {
+  background-color: #ffd5e1;
+  text-align: center;
+  padding: 20px;
+  color: #7a004b;
+  font-weight: bolder;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  box-shadow: 0 -3px 6px rgba(0, 0, 0, 0.05);
+  margin-top: auto;
+}
+
+/* Offers Section */
+.offers {
+  text-align: center;
+  padding: 80px 20px;
+}
+.offers h3 {
+  color: #e60073;
+  font-size: 50px;
+  margin-bottom: 40px;
+}
+.offer-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+}
+.offer-card {
+  background-color: #fff7f8;
+  border: 2px solid #ffd5e1;
+  border-radius: 25px;
+  padding: 15px;
+  width: 300px;
+  box-shadow: 0 5px 15px rgba(230, 0, 115, 0.2);
+  font-weight: bold;
+  text-align: center;
+}
+.offer-card:hover {
+  box-shadow: 0 8px 15px rgba(230, 0, 115, 0.3);
+}
+.offer-card img {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 80%;
+  margin-bottom: 15px;
+}
+.offer-card h4 {
+  color: #e60073;
+  margin-bottom: 15px;
+  font-size: 22px;
+}
+.offer-card p {
+  font-size: 18px;
+}
+
+/* --- Navbar Mobile Only Icons --- */
+.nav-links.mobile {
+  display: none;
+}
+.nav-links.desktop {
+  display: flex;
+  gap: 15px;
+}
+
+/* --- Mobile Responsive --- */
+@media (max-width: 600px) {
+  /* Navbar */
+  .navbar {
+    flex-direction: column;
+    align-items: center;
+    padding: 10px 15px;
+  }
+  .logo {
+    font-size: 28px;
+    padding-left: 0;
+    margin-bottom: 10px;
+    text-align: center;
+  }
+  .nav-links.desktop {
+    display: none;
+  }
+  .nav-links.mobile {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 100%;
+    padding: 5px 0;
+  }
+  .nav-links.mobile a {
+    font-size: 22px;
+    margin: 0 5px;
+    color: #7a004b;
+  }
+  .nav-links.mobile a:hover {
+    color: #e60073;
+  }
+
+  /* Hero Section */
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    margin: 10px;
+    padding: 10px;
+  }
+  .Bakery-Girl {
+    padding-left: 0;
+    margin-top: 10px;
+  }
+  .Bakery-Girl img {
+    max-width: 120px;
+    max-height: 120px;
+  }
+  .hero-content {
+    width: 90%;
+    max-width: 95%;
+    padding: 15px;
+    margin: 15px auto;
+    border-radius: 15px;
+  }
+
+  /* Cards / menu / offers stacked */
+  .card-container,
+  .menu-grid,
+  .offer-list {
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+  }
+  .card, .menu-card, .offer-card {
+    width: 90%;
+    max-width: 280px;
+    margin: 10px auto;
+    box-sizing: border-box;
+    padding: 15px;
+  }
+  .card img, .menu-card img, .offer-card img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 50%;
+  }
+
+  /* About / Bestsellers images */
+  .about img {
+    width: 150px;
+    height: auto;
+    margin: 10px 0;
+  }
+  .bestsellers img {
+    width: 100px;
+    height: 100px;
+    margin-bottom: 10px;
+  }
+
+  /* Text resizing */
+  h3 {
+    font-size: 28px;
+  }
+  .hero-content h2, .hero-content p,
+  .about p, .bestsellers p,
+  .menu-card h4, .offer-card h4 {
+    font-size: 14px;
+  }
+  .Contact {
+    padding: 40px 10px;
+    font-size: 16px;
+  }
+}
