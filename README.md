@@ -1,70 +1,81 @@
-# Getting Started with Create React App
+## SweetBite | Bakes & Bliss
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+### Responsive Bakery Website
+A modern, **responsive pastry shop website** built using **React.js** and **CSS3**.
+This project showcases an interactive and visually appealing UI for an online bakery — including sections for Home, About, Menu, Offers, and Contact, with dynamic daily specials and mobile-friendly navigation.
 
-## Available Scripts
+### Preview
+A beautifully designed bakery website featuring a pink aesthetic, smooth layouts, hover animations, and adaptive navigation (text links for desktop and icons for mobile).
+Each section highlights baked goods, special offers, and contact details for the SweetBite bakery brand.
 
-In the project directory, you can run:
+### Features
+*  Responsive layout for all screen sizes (mobile, tablet, desktop)
+*  Custom-designed components using pure CSS (no frameworks)
+*  Dynamic "Today's Special" feature using React hooks (`useState`, `useEffect`)
+*  Mobile-friendly navigation with FontAwesome icons
+*  Smooth hover effects, shadows, and transitions for a premium look
+*  Modular React components for each page (Home, About, Menu, Offers, Contact, Footer)
+*  Integrated local images for a realistic visual experience
 
-### `npm start`
+### Tech Stack
+ **React.js** --> Component-based UI and routing          
+ **CSS3** --> Styling, responsiveness, and animations 
+ **React Router DOM** --> Navigation between pages                
+ **React Icons** --> Mobile icon set for navbar             
+ **JavaScript (ES6)** --> Logic and interactivity                 
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+### 📁 Project Structure
+📂 SweetBite/
+├── 📄 src/
+│   ├── 📂 components/
+│   │   ├── Navbar.jsx         # Responsive navbar (desktop + mobile)
+│   │   ├── Footer.jsx         # Footer section
+│   ├── 📂 pages/
+│   │   ├── Home.jsx           # Hero section & Bestsellers
+│   │   ├── About.jsx          # Bakery story & images
+│   │   ├── Menu.jsx           # Product menu grid
+│   │   ├── Offer.jsx          # Special offers list
+│   │   └── Contact.jsx        # Contact details
+│   ├── 📄 App.css             # Custom global styling
+│   └── 📄 App.js              # Main app entry point
+├── 📂 public/
+│   ├── 📂 Images/             # Bakery images and product photos
+│   └── 📄 index.html
+└── 📄 README.md               # Project documentation
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+### How to Run
 
-### `npm test`
+1. **Clone the repository:**
+   git clone https://github.com/YourUsername/SweetBite.git
+   
+3. **Navigate to the folder:**
+   cd SweetBite
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+4. **Install dependencies:**
+   npm install
 
-### `npm run build`
+5. **Start the development server:*
+   npm start
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+6. Open [http://localhost:3000](http://localhost:3000) in your browser
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+### Customization
+* Edit `App.css` to modify colors, fonts, or button styles
+* Add or remove products in the `Menu.jsx` array
+* Update offers and expiry dates inside `Offer.jsx`
+* Replace images in the `public/Images` folder
+* Edit bakery name, tagline, and contact details in respective components
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+### Responsive Design
+* Adaptive layout for mobile and tablet viewports
+* Automatic switch to icon-based navbar for screens ≤600px
+* Uses Flexbox and CSS media queries for smooth resizing
 
-### `npm run eject`
+### License
+This project is **open-source** and available under the **MIT License**.
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+### Author
+**Developed by:** Mahalakshmi Gopinath
+ Email: [mahagmaha05@gmail.com]
+ GitHub: [github.com/MahalakshmiGopinath19]
+ Linkedin: [www.linkedin.com/in/mahagopi19]
